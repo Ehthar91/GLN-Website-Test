@@ -1,0 +1,11 @@
+/* Results and finish status — Classroom Car Race v5.2.3 */
+#raceV523Banner:not([hidden]){margin:6px auto 12px;text-align:center;font-weight:700;font-size:clamp(.78rem,1.3vw,.95rem);color:#b5d6f9;max-width:800px}
+#raceV523StudentNote:not([hidden]){display:block;margin:10px auto;padding:12px 16px;border:1px solid rgba(99,198,255,.32);border-radius:12px;background:rgba(18,54,89,.8);font-weight:750;font-size:clamp(.86rem,1.4vw,1.05rem);text-align:center;color:#e6f5ff}
+.race-v523-finish-time:not([hidden]){padding:5px 11px;border:1px solid rgba(88,220,170,.4);border-radius:20px;color:#b9ffe3;font-weight:800;white-space:nowrap}
+.race-v523-status{margin:6px 0 0;padding:5px 6px;font-size:clamp(.65rem,1.2vw,.83rem);font-weight:850;line-height:1.25;border-radius:6px;background:rgba(10,24,42,.28);color:#fff;text-align:center}
+.race-v523-row-status{white-space:nowrap;font-weight:750;color:#aee8ff;font-size:.78rem}
+.race-v523-lane-status{display:inline-block;font-weight:800;font-size:.72rem;color:#b9ffe3;line-height:1.35;white-space:nowrap}
+.race-v523-incomplete .race-v523-lane-status{color:#fed7aa}
+.race-results[data-end-reason="teacher"] .race-v3-winner,.race-results[data-end-reason="time-up"] .race-v3-winner{font-size:clamp(1rem,2.5vw,1.3rem)}
+@media(max-width:700px){.race-v523-row-status{white-space:normal}.race-v523-status{font-size:.68rem}.race-v523-lane-status{font-size:.62rem}}
+@media print{#raceV523StudentNote{display:none!important}.race-v523-status,.race-v523-row-status{color:#111!important}}

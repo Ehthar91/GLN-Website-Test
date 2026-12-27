@@ -1,0 +1,19 @@
+{
+  "name": "GLN Karen Typing Center — Type Studio",
+  "short_name": "GLN Type",
+  "description": "Type Sgaw Karen, Pwo Karen and English using the main GLN Karen Typing Center typing page.",
+  "id": "./",
+  "start_url": "./#type",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#091629",
+  "theme_color": "#091629",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
